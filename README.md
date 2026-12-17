@@ -221,6 +221,7 @@ Run image generation and editing models locally.
 | Tool | Description | Backend |
 |------|-------------|---------|
 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | Powerful and modular Stable Diffusion GUI and backend with node-based workflow. | PyTorch |
+| [Jopa](https://github.com/Vovala14/Jopa) | Browser front end that maps exported API workflows to forms for local image and video generation. | ComfyUI |
 | [Automatic1111 (SD WebUI)](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | The most popular Stable Diffusion web UI with extensive extension ecosystem. | PyTorch |
 | [Fooocus](https://github.com/lllyasviel/Fooocus) | Focus on prompting and generating. Offline, open source, free Midjourney-like experience. | PyTorch |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI) | Professional creative engine for Stable Diffusion with a polished node-based UI. | PyTorch |
