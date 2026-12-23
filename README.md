@@ -181,7 +181,7 @@ Retrieval-augmented generation tools that keep your data private.
 | [Quivr](https://github.com/QuivrHQ/quivr) | Your second brain, powered by generative AI. Personal productivity assistant. | Multiple |
 | [LocalGPT](https://github.com/PromtEngineer/localGPT) | Chat with your documents on your local device. Inspired by privateGPT. | Hugging Face |
 | [Khoj](https://github.com/khoj-ai/khoj) | Personal AI assistant for your notes, documents, and images. Self-hostable. | Multiple |
-| [aiFetchly](https://github.com/robertzengcn/aiFetchly) | Local-first desktop AI agent for business automation (research, documents, customer communication, scheduled workflows) with plugins/MCP and business knowledge. Freemium. Website: https://www.aifetchly.com | Windows, macOS, Linux | Apache-2.0 | | | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one desktop AI app with built-in RAG, agents, and multi-user support. | Multiple |
+ | | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one desktop AI app with built-in RAG, agents, and multi-user support. | Multiple |
 | [Danswer](https://github.com/danswer-ai/danswer) | Open-source enterprise question-answering over your company's documents. | Multiple |
 | [Open WebUI (RAG)](https://docs.openwebui.com/features/rag/) | Built-in RAG support in Open WebUI for document-grounded conversations. | Ollama/OpenAI |
 | [Verba](https://github.com/weaviate/Verba) | The Golden RAGtriever. Open-source RAG application built on Weaviate. | Weaviate |
