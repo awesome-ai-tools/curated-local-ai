@@ -96,7 +96,8 @@ User-friendly interfaces for interacting with local models.
 | [Text Generation WebUI](https://github.com/oobabooga/text-generation-webui) | Gradio-based web UI for running large language models. Supports many backends. | Web (Self-hosted) | AGPL-3.0 |
 | [KoboldCpp](https://github.com/LostRuins/koboldcpp) | Easy-to-use AI text generation with GGUF support. Single file executable. | macOS, Windows, Linux | AGPL-3.0 |
 | [SillyTavern](https://github.com/SillyTavern/SillyTavern) | LLM frontend for power users. Advanced character and roleplay features. | Web (Self-hosted) | AGPL-3.0 |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one desktop and Docker AI app with built-in RAG, agents, and more. | macOS, Windows, Linux | MIT |
+| [aiFetchly](https://github.com/robertzengcn/aiFetchly) | Local-first desktop AI agent for business automation (research, documents, customer communication, scheduled workflows) with plugins/MCP and business knowledge. Freemium. Website: https://www.aifetchly.com | Windows, macOS, Linux | Apache-2.0 | 
+ | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one desktop and Docker AI app with built-in RAG, agents, and more. | macOS, Windows, Linux | MIT |
 | [Chatbox](https://github.com/Bin-Huang/chatbox) | Desktop client for ChatGPT, Claude, and local models (Ollama). | macOS, Windows, Linux | GPL-3.0 |
 | [LibreChat](https://github.com/danny-avila/LibreChat) | Enhanced ChatGPT clone supporting many AI providers including local models. | Web (Self-hosted) | MIT |
 | [Lobe Chat](https://github.com/lobehub/lobe-chat) | Modern-design ChatGPT/LLM UI framework supporting Ollama and local providers. | Web (Self-hosted) | MIT |
@@ -180,7 +181,7 @@ Retrieval-augmented generation tools that keep your data private.
 | [Quivr](https://github.com/QuivrHQ/quivr) | Your second brain, powered by generative AI. Personal productivity assistant. | Multiple |
 | [LocalGPT](https://github.com/PromtEngineer/localGPT) | Chat with your documents on your local device. Inspired by privateGPT. | Hugging Face |
 | [Khoj](https://github.com/khoj-ai/khoj) | Personal AI assistant for your notes, documents, and images. Self-hostable. | Multiple |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one desktop AI app with built-in RAG, agents, and multi-user support. | Multiple |
+| [aiFetchly](https://github.com/robertzengcn/aiFetchly) | Local-first desktop AI agent for business automation (research, documents, customer communication, scheduled workflows) with plugins/MCP and business knowledge. Freemium. Website: https://www.aifetchly.com | Windows, macOS, Linux | Apache-2.0 | | | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one desktop AI app with built-in RAG, agents, and multi-user support. | Multiple |
 | [Danswer](https://github.com/danswer-ai/danswer) | Open-source enterprise question-answering over your company's documents. | Multiple |
 | [Open WebUI (RAG)](https://docs.openwebui.com/features/rag/) | Built-in RAG support in Open WebUI for document-grounded conversations. | Ollama/OpenAI |
 | [Verba](https://github.com/weaviate/Verba) | The Golden RAGtriever. Open-source RAG application built on Weaviate. | Weaviate |
